@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Project artifacts
+models/*.joblib
+reports/*.png
+reports/*.csv
+
+# Datasets (do not commit the Kaggle data or large CSVs)
+data/creditcard.csv
+
+# OS / editor
+.DS_Store
+.idea/
